@@ -1,9 +1,4 @@
-#include <fstream>
-#include <iostream>
-#include <string>
-
-int main() {
-    const std::string html = R"html(<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
 <meta charset="UTF-8">
@@ -162,7 +157,7 @@ int main() {
   const R = [
     { tag:'心理恐怖', name:'米塔', en:'MiSide', bg:'linear-gradient(135deg,#be185d,#7c3aed)', short:'MiSide',
       desc:'心理恐怖冒险《米塔》（MiSide）Windows 安装包，单文件约 1.94 GB。',
-      tags:['#米塔','#MiSide','#心理恐怖'], updated:'2026.12.21', size:'1.94 GB', version:'1.0', platform:'Windows', license:'商业软件（安装包）', source:'夸克网盘', url:'https://pan.quark.cn/s/02fd16487ca5#/list/share',
+      tags:['#米塔','#MiSide','#心理恐怖'], updated:'2026.12.21', size:'1.94 GB', version:'1.0', platform:'Windows', license:'商业软件（安装包）', source:'百度网盘', url:'https://pan.quark.cn/s/02fd16487ca5#/list/share',
       intro:'《米塔》（MiSide）是一款由 AIHASTO 开发的心理恐怖冒险游戏，讲述玩家被虚拟世界的"米塔"吸引，逐步陷入真实与虚拟界限模糊的故事。',
       note:'' },
     { tag:'即时战略', name:'魔兽争霸Ⅲ：冰封王座', en:'Warcraft III: The Frozen Throne', bg:'linear-gradient(135deg,#1e3a8a,#0f766e)', short:'WAR3',
@@ -187,7 +182,7 @@ int main() {
       note:'' },
     { tag:'第一人称射击', name:'使命召唤9：黑色行动2', en:'Call of Duty: Black Ops II', bg:'linear-gradient(135deg,#7c2d12,#3f3f46)', short:'COD9',
       desc:'经典第一人称射击《使命召唤9：黑色行动2》（COD9）Windows 安装包，分卷共约 22.10 GB。',
-      tags:['#使命召唤','#黑色行动2','#COD9'], updated:'2026.12.22', size:'22.10 GB', version:'1.5', platform:'Windows', license:'商业软件（安装包）', source:'夸克网盘', url:'https://pan.quark.cn/s/4d7f1b67ea97#/list/share',
+      tags:['#使命召唤','#黑色行动2','#COD9'], updated:'2026.12.22', size:'22.10 GB', version:'1.5', platform:'Windows', license:'商业软件（安装包）', source:'百度网盘', url:'https://pan.quark.cn/s/4d7f1b67ea97#/list/share',
       intro:'《使命召唤：黑色行动2》（Call of Duty: Black Ops II，常称 COD9）是 Treyarch 开发、Activision 发行的第一人称射击游戏，以近未来与冷战时期为背景，包含单人战役、僵尸模式与多人对战等玩法，是《使命召唤》系列的经典作品之一。',
       note:'' }
   ];
@@ -279,15 +274,7 @@ int main() {
 </script>
 </body>
 </html>
-)html";
 
-    std::ofstream out("index.html", std::ios::binary);
-    if (!out) {
-        std::cerr << "创建 index.html 失败\n";
-        return 1;
-    }
-    out << html;
-    out.close();
     std::cout << "已生成 index.html，用浏览器打开即可查看。\n";
     return 0;
 }
